@@ -1,3 +1,11 @@
+# Named Entity Recognition for Financial Crime
+
+Corporate research project with Societe Generale (CentraleSupélec): detecting sanctioned or embargo-related entities in transaction text using NLP and neural network models trained on synthetic data modelled on observed patterns.
+
+**Stack:** Python, NLP, named entity recognition, Jupyter
+
+---
+
 # Named Entity Recognition for Financial Crimes : Corporate Research Project with Societe Generale
 
 The purpose of this analysis is to perform named entity recognition (NER) on a transaction-level dataset for the financial crimes team in the sanctions and embargo division of Societe Generale. The goal of this analysis is to identify entities related to potential financial crimes, such as sanctioned individuals, countries, or entities involved in money laundering.
